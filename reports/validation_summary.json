@@ -1,0 +1,14 @@
+{
+  "input_dir": "data/synthetic",
+  "issues": [],
+  "row_counts": {
+    "facility_parameters": 100,
+    "feedstock_sources": 100,
+    "logistics": 100,
+    "market_assumptions": 100,
+    "methane_yield": 100,
+    "scenario_metadata": 100,
+    "scenarios": 100
+  },
+  "valid": true
+}

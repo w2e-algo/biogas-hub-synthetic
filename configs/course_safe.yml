@@ -1,0 +1,22 @@
+mode: course_safe
+random_seed: 42
+number_of_scenarios: 24
+output_directory: data/synthetic
+inputs:
+  methane_yield_source: null
+  tea_workbook: null
+generator_ranges:
+  methane_yield_m3_ch4_per_kg_vs:
+    min: 0.12
+    max: 0.58
+  annual_quantity_tonnes:
+    min: 1000
+    max: 90000
+  capex_rounding_aud: 10000
+scenario_flags:
+  baseline: true
+  high_feedstock: true
+  low_feedstock: true
+  high_price_volatility: true
+  low_yield_stress: true
+  transport_disruption: true
